@@ -4,7 +4,6 @@ I build AI agents and the controls around them: what an agent may do, what it ma
 
 ### Agent engineering
 
-- **[spark-agent](https://github.com/kestrium/spark-agent)**: a small terminal coding agent. It runs on Grok or any other provider, asks before it changes anything, and stops at the limits you set.
 - **[pydantic-ai-logfire-showcase](https://github.com/kestrium/pydantic-ai-logfire-showcase)**: what a platform team needs to see before an agent goes live. Approval gates, spend caps, refusal checks, traces and 40 eval cases.
 - **[agent-traffic-control](https://github.com/kestrium/agent-traffic-control)**: hooks that let several coding agents share one machine without running it out of memory or editing the same repo.
 - **[code-puppy-speculation-ab](https://github.com/kestrium/code-puppy-speculation-ab)**: 540 paired runs across 3 models to find out whether speculative code mode makes an agent faster. On short tasks it did not, and the data shows why.
