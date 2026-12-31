@@ -22,7 +22,6 @@ Fixes and reports in tools I use, each with a reproduction:
 ### Also
 
 - **[skydive-wake](https://github.com/kestrium/skydive-wake)** and **[skydive-speak](https://github.com/kestrium/skydive-speak)**: a local wake word and a voice for a Mac assistant, in Swift
-- **[stack-pals](https://github.com/kestrium/stack-pals)**: a counting game for little kids, about 40 KB and offline ([play it](https://kestrium.github.io/stack-pals/))
 
 I also run [Proto Node Labs](https://protonodelabs.com), where I ship software for small businesses.
 
