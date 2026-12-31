@@ -2,6 +2,10 @@
 
 I build AI agents and the controls around them: what an agent may do, what it may spend, and how you can prove it stayed inside that.
 
+### Running an agent crew
+
+- **[average-joe-agent-crew](https://github.com/kestrium/average-joe-agent-crew)**: a guide to running Hermes and a small Grok Bot crew, with shared notes in **[rocketbrain-template](https://github.com/kestrium/rocketbrain-template)** and coding agents on another machine through **[rocket-runner](https://github.com/kestrium/rocket-runner)**.
+
 ### Agent engineering
 
 - **[pydantic-ai-logfire-showcase](https://github.com/kestrium/pydantic-ai-logfire-showcase)**: what a platform team needs to see before an agent goes live. Approval gates, spend caps, refusal checks, traces and 40 eval cases.
