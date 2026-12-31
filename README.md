@@ -28,4 +28,4 @@ Fixes and reports in tools I use, each with a reproduction:
 
 I also run [Proto Node Labs](https://protonodelabs.com), where I ship software for small businesses.
 
-[maverickjackson.com](https://maverickjackson.com) · [X](https://x.com/kestrium)
+[kestrium.dev](https://kestrium.dev) · [X](https://x.com/kestrium)
